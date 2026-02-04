@@ -1,0 +1,120 @@
+/*
+ * Sidebar Tools CSS
+ * Consistent styling for tool page sidebars
+ */
+
+/* Content Wrapper Layout */
+.content-wrapper {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: space-between !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+  /* padding: 1.5rem !important; */
+  position: relative !important;
+}
+
+.main-tool-container {
+  flex: 1 1 65% !important;
+  margin-right: 2rem !important;
+  min-width: 0 !important; /* Fix for flexbox overflow */
+}
+
+.sidebar-container {
+  flex: 0 0 25% !important;
+  margin-top: 2rem !important;
+  display: block !important; /* Ensure sidebar is visible */
+  visibility: visible !important; /* Force visibility */
+  min-width: 250px !important;
+  z-index: 10 !important;
+}
+
+/* Sidebar Box Styling */
+.sidebar-box {
+  background-color: #f8f9fa !important;
+  border-radius: 10px !important;
+  padding: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+  border: 1px solid #e9ecef !important;
+  display: block !important;
+  visibility: visible !important;
+}
+
+.sidebar-box h3 {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-list li {
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.sidebar-list li i {
+  color: var(--hunter-green);
+  margin-right: 0.5rem;
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+/* Platform list styling */
+.platform-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.platform-list li {
+  flex: 0 0 calc(50% - 0.5rem);
+  margin-bottom: 0.5rem;
+}
+
+.platform-list li i {
+  font-size: 1.1rem;
+}
+
+.sidebar-list a {
+  color: var(--pine-teal);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+}
+
+.sidebar-list a i {
+  margin-right: 0.5rem;
+}
+
+.sidebar-list a:hover {
+  color: var(--fern);
+  text-decoration: underline;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .main-tool-container,
+  .sidebar-container {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  .sidebar-container {
+    order: 2; /* Move sidebar below main content on mobile */
+  }
+}
